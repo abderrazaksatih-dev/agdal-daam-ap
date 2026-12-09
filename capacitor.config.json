@@ -1,0 +1,11 @@
+{
+  "appId": "ma.men.agdal.daam",
+  "appName": "دعم لأكدال",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
